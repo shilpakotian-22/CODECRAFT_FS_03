@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="app">
+  <header class="topbar small">
+    <a href="index.html" class="back">← Continue shopping</a>
+  </header>
+
+  <main>
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+
+    <h3>Shipping</h3>
+    <form id="orderForm">
+      <input name="name" placeholder="Name" required />
+      <input name="address" placeholder="Address" required />
+      <input name="city" placeholder="City" />
+      <input name="phone" placeholder="Phone" />
+      <button type="submit" class="primary">Place Order</button>
+    </form>
+  </main>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
